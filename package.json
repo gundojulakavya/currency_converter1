@@ -1,6 +1,6 @@
 {
   "name": "currency-converter",
-  "homepage": "https://gundojulakavya.github.io/currency_converter",
+  "homepage": ".",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
